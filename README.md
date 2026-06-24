@@ -4,13 +4,13 @@ Analyzing Cyclistic bike-share trip data to uncover behavioral differences betwe
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project is the capstone case study for the **Google Data Analytics Professional Certificate**. Using the full data analysis process — **Ask, Prepare, Process, Analyze, Share, and Act** — I analyzed 12 months of Cyclistic bike-share trip data to uncover how annual members and casual riders use the service differently, and what that means for Cyclistic's marketing strategy.
 
 ---
 
-## 🎯 Business Task
+## Business Task
 
 > **How do annual members and casual riders use Cyclistic bikes differently?**
 
@@ -68,11 +68,9 @@ All 12 monthly datasets were loaded and processed using Power Query in Excel. Th
 
 ## ✅ Recommendations
 
-1. **Launch marketing campaigns in Q3** — both user groups are most active during this period, maximizing campaign visibility and conversion potential.
-
-2. **Introduce weekend and leisure-focused membership tiers** — casual riders are already engaged users; they just need a membership that fits how they ride. A leisure-oriented tier (e.g., weekend-only or evening-focused) removes the mismatch between their usage pattern and the standard membership structure.
-
-3. **Run time-limited weekend promotions and discounts** — lowering the financial barrier at the point of highest casual ridership (weekends) reduces friction and encourages sign-ups.
+1. 1. Launch major membership campaigns during Q3 when ridership is highest.
+2. Offer weekend membership promotions targeted at casual riders, who are most active during this period.
+3. Develop commuter-focused marketing campaigns that highlight the cost and convenience benefits of membership for frequent riders.
 
 ---
 
@@ -94,4 +92,4 @@ This project was completed as part of the [Google Data Analytics Professional Ce
 
 ---
 
-*Feel free to explore the files above, and reach out via [LinkedIn](#) if you have any questions or feedback!*
+*Feel free to explore the files above, and reach out via [LinkedIn](https://www.linkedin.com/in/emeka-osakwe) if you have any questions or feedback!*
