@@ -54,7 +54,7 @@ All 12 monthly datasets were loaded and processed using Power Query in Excel. Th
 
 ## 📊 Key Findings
 
-![Cyclistic Analysis Dashboard](visuals/dashboard.png)
+![Cyclistic Analysis Dashboard](Visual/dashboard.png)
 
 ---
 
