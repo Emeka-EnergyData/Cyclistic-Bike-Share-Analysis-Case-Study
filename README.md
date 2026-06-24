@@ -121,8 +121,4 @@ This project was completed as part of the [Google Data Analytics Professional Ce
 
 ---
 
-*Feel free to explore the files above, and reach out via [LinkedIn](#) if you have any questions or feedback!*
-
----
-
 *Feel free to explore the files above, and reach out via [LinkedIn](https://www.linkedin.com/in/emeka-osakwe) if you have any questions or feedback!*
