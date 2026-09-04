@@ -2,9 +2,6 @@
 ### Google Data Analytics Professional Certificate — Capstone Project
 Analyzing Cyclistic bike-share trip data to uncover behavioral differences between casual riders and annual members — Google Data Analytics Capstone.
 
-## Cyclistic Bike-Share Analysis
-### Google Data Analytics Professional Certificate — Capstone Project
-
 ## Project Overview
 
 This project is the capstone case study for the **Google Data Analytics Professional Certificate**. Using the full data analysis process — **Ask, Prepare, Process, Analyze, Share, and Act** — I analyzed 12 months of Cyclistic bike-share trip data to uncover how annual members and casual riders use the service differently, and what that means for Cyclistic's marketing strategy.
