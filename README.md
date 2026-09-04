@@ -59,7 +59,6 @@ Q3 is the busiest period for both members and casual riders. This seasonal patte
 
 Both groups prefer electric bikes across all hours of the day, making them the go-to choice for quick, convenient trips. However, classic bikes consistently average longer ride durations for both groups — suggesting riders switch to classic bikes when they plan a longer, more leisurely outing.
 
----
 ### Summary Table
 
 | Metric | Members | Casual Riders |
@@ -71,6 +70,8 @@ Both groups prefer electric bikes across all hours of the day, making them the g
 | Busiest season | Q3 | Q3 |
 | Preferred bike type | Electric (short trips) | Electric (short trips) |
 | Longer rides | Classic bike | Classic bike |
+
+---
 
 ## Recommendations
 
