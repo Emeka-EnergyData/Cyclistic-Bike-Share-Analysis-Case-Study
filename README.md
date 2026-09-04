@@ -4,18 +4,18 @@ Analyzing Cyclistic bike-share trip data to uncover behavioral differences betwe
 
 ---
 
-# 🚲 Cyclistic Bike-Share Analysis
+## Cyclistic Bike-Share Analysis
 ### Google Data Analytics Professional Certificate — Capstone Project
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project is the capstone case study for the **Google Data Analytics Professional Certificate**. Using the full data analysis process — **Ask, Prepare, Process, Analyze, Share, and Act** — I analyzed 12 months of Cyclistic bike-share trip data to uncover how annual members and casual riders use the service differently, and what that means for Cyclistic's marketing strategy.
 
 ---
 
-## 🎯 Business Task
+## Business Task
 
 > **How do annual members and casual riders use Cyclistic bikes differently?**
 
@@ -23,7 +23,7 @@ Understanding this difference is key to helping Cyclistic's marketing team desig
 
 ---
 
-## 📂 Data Source
+## Data Source
 
 - **Source:** First-party data generated internally by Cyclistic
 - **Period covered:** 2025 (12 monthly CSV files)
@@ -33,13 +33,13 @@ Understanding this difference is key to helping Cyclistic's marketing team desig
 
 ---
 
-## 🔧 Tools Used
+## Tools Used
 
 - **Microsoft Excel** — Power Query for loading, cleaning, and transforming data
 
 ---
 
-## 🧹 Data Cleaning & Preparation
+## Data Cleaning & Preparation
 
 All 12 monthly datasets were loaded and processed using Power Query in Excel. The following steps were taken:
 
@@ -52,7 +52,7 @@ All 12 monthly datasets were loaded and processed using Power Query in Excel. Th
 
 ---
 
-## 📊 Key Findings
+## Key Findings
 
 ![Cyclistic Analysis Dashboard](Visual/dashboard.png)
 
@@ -96,14 +96,14 @@ Both groups prefer electric bikes across all hours of the day, making them the g
 
 ---
 
-## ✅ Recommendations
+## Recommendations
 
 1. Launch major membership campaigns during Q3 when ridership is highest.
 2. Offer weekend membership promotions targeted at casual riders, who are most active during this period.
 3. Develop commuter-focused marketing campaigns that highlight the cost and convenience benefits of membership for frequent riders.
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 cyclistic-bike-share-analysis/
@@ -115,7 +115,7 @@ cyclistic-bike-share-analysis/
 
 ---
 
-## 🏅 Certificate
+## Certificate
 
 This project was completed as part of the [Google Data Analytics Professional Certificate](https://grow.google/certificates/data-analytics/) on Coursera.
 
